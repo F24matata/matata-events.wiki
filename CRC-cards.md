@@ -60,13 +60,6 @@ Class: QR Code
     * Organizer
     * Administrator
 
-Class Firebase
-* Responsibilities
-    * Store event and user data
-* Collaborators:
-    * Event
-    * Administrator
-
 Class Image Manager
 * Responsibilities:
     * Upload or remove images
