@@ -1,4 +1,3 @@
-# Welcome to the matata-events wiki!
 ## Team Matata members:
 - Chirooth Girigowda
 - Shivaansh Bhatia
