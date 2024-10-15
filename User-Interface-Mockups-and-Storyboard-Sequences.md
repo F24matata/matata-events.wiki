@@ -29,3 +29,8 @@
 # Organizer View
 
 ![image](https://github.com/user-attachments/assets/682a7fb5-0921-4261-9d2b-f679b24cce9e)
+
+# Admin View
+
+![image](https://github.com/user-attachments/assets/f4036958-8cb5-4e15-aa38-c69d2cec4d11)
+
