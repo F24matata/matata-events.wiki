@@ -57,6 +57,8 @@ files, images, QR code data
 - **Notification**
 
 ## Class: Notification
+<img width="325" alt="Screen Shot 2024-10-15 at 1 54 19 PM" src="https://github.com/user-attachments/assets/911e110a-ee18-4741-a67c-e449f325a693">
+
 **Responsibilities:**
 - Send notifications to entrants and organizers
 - Provide opt-out options
