@@ -43,6 +43,8 @@ files, images, QR code data
 - **Image Manager**
 
 ## Class: Event
+<img width="323" alt="Screen Shot 2024-10-15 at 1 52 02 PM" src="https://github.com/user-attachments/assets/a5689f75-334a-455e-b3af-d745c5b7d1eb">
+
 **Responsibilities:**
 - Store and manage event information
 - Manage waiting list and pooling system
