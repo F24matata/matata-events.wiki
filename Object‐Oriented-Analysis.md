@@ -69,6 +69,8 @@ files, images, QR code data
 - **Organizer**
 
 ## Class: QR Code
+<img width="325" alt="Screen Shot 2024-10-15 at 1 56 07 PM" src="https://github.com/user-attachments/assets/fb97c794-eb78-475c-b52a-8ec0976435c2">
+
 **Responsibilities:**
 - Generate and store QR codes for events
 - Handle QR code scanning
@@ -80,6 +82,8 @@ files, images, QR code data
 - **Administrator**
 
 ## Class: Image Manager
+<img width="262" alt="Screen Shot 2024-10-15 at 1 58 41 PM" src="https://github.com/user-attachments/assets/f481f8a2-5feb-4225-b209-550c8c0ef988">
+
 **Responsibilities:**
 - Upload or remove images
 
