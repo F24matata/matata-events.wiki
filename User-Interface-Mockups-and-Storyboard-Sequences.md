@@ -19,9 +19,9 @@
 16. Clicking on an **unregistered event** will open its details page.
 
 ## UI
-### legend included
+### Legend included
 ![image](https://github.com/user-attachments/assets/bc7a542b-d32a-4503-a68b-ca5e5f7365db)
-### no legend included
+### No legend included
 ![image](https://github.com/user-attachments/assets/bff0d60a-6c83-41d4-978e-d4d2df69b856)
 
 
