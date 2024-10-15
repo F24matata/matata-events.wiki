@@ -27,8 +27,21 @@
 
 
 # Organizer View
+## Legend/Key
 
+1. Clicking on the **organizer profile** will take the organizer to the edit profile page.
+2. Selecting an **event from the list** will open the edit event details page.
+3. Clicking the **‘+’ icon** will direct the organizer to the create new event page.
+4. Tapping the **QR code icon** allows the organizer to view and share the event's QR code.
+5. Creating an event will **automatically generate a QR code** for that event.
+6. Clicking the **draw button** will navigate the organizer to the draw page.
+7. Tapping the **map button** will display users mapped on the event map.
+8. Clicking the **draw button** will take the organizer to the page where they can select their attendees.
+
+## UI
+### Legend included
 ![image](https://github.com/user-attachments/assets/682a7fb5-0921-4261-9d2b-f679b24cce9e)
+### No legend included
 
 # Admin View
 
