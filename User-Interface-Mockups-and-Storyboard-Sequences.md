@@ -46,5 +46,5 @@
 
 # Admin View
 
-![image](https://github.com/user-attachments/assets/f4036958-8cb5-4e15-aa38-c69d2cec4d11)
+![image](https://github.com/user-attachments/assets/7942110d-950e-4f9c-8f43-b89034dfd0cf)
 
