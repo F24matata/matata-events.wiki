@@ -14,6 +14,8 @@
 - **QR Code**
 
 ## Class: Organizer
+<img width="310" alt="Screen Shot 2024-10-15 at 1 47 42 PM" src="https://github.com/user-attachments/assets/112f02a8-f639-4293-abb9-8c1f16e54bc6">
+
 **Responsibilities:**
 - Maintain facility profile
 - Create and manage Events
@@ -26,8 +28,11 @@
 - **Image Manager**
 
 ## Class: Administrator
+<img width="342" alt="Screen Shot 2024-10-15 at 1 48 50 PM" src="https://github.com/user-attachments/assets/eaa31f13-c312-49f6-a4dd-41289ca2da5d">
+
 **Responsibilities:**
-- Monitor all events, profiles, images, QR code data
+- Monitor all events, pro
+files, images, QR code data
 - Remove contents and facilities that violate app policy
 
 **Collaborators:**
