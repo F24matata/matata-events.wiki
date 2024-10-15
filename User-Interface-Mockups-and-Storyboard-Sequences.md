@@ -45,6 +45,23 @@
 ![image](https://github.com/user-attachments/assets/70fb5532-b462-45f5-a2ad-7e5599369400)
 
 # Admin View
+## Legend/Key
 
-![image](https://github.com/user-attachments/assets/7942110d-950e-4f9c-8f43-b89034dfd0cf)
+1. Clicking on **Manage Events** allows the admin to view all active and inactive events.
+2. Selecting an event from the list opens the **Event Detail Page**, where the admin can modify event details.
+3. Clicking the **Map Button** will display the event location on a map.
+4. Tapping on any drop pin will open the event detail page for that specific event.
+5. Clicking the **QR Code Icon** reveals the generated QR code for the event.
+6. Selecting **Manage Organization** allows the admin to modify the event organization details.
+7. Clicking on an organizer's profile enables the admin to edit organizer information.
+8. Selecting **Manage Entrants** allows the admin to modify user profiles.
+9. Clicking on a user profile grants the admin access to edit that specific user's details.
+
+## UI
+### Legend included
+![image](https://github.com/user-attachments/assets/01307f3a-238b-404b-9e09-08ddcd604993)
+### No legend included
+![image](https://github.com/user-attachments/assets/afa09a2e-d6f7-4cb5-9b6e-1d87c8e6e206)
+
+
 
