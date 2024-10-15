@@ -5,4 +5,4 @@
 
 # Organizer View
 
-![image](https://github.com/user-attachments/assets/c37e0d81-6791-4609-b6a0-e6c32e5c913a)
+![image](https://github.com/user-attachments/assets/682a7fb5-0921-4261-9d2b-f679b24cce9e)
