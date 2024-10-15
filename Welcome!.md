@@ -1,5 +1,5 @@
 # Welcome to the matata-events wiki!
-## Team Matata consists of:
+## Team Matata members:
 - Chirooth Girigowda
 - Shivaansh Bhatia
 - Brian Lau
