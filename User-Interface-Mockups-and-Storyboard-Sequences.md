@@ -18,7 +18,8 @@
 15. After accepting an invitation, the user can still **unregister from the event later**.
 16. Clicking on an **unregistered event** will open its details page.
 
-## ![image](https://github.com/user-attachments/assets/bc7a542b-d32a-4503-a68b-ca5e5f7365db)
+## UI
+![image](https://github.com/user-attachments/assets/bc7a542b-d32a-4503-a68b-ca5e5f7365db)
 
 
 # Organizer View
