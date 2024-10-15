@@ -1,5 +1,5 @@
 # Entrant View
-# Legend/Key
+## Legend/Key
 
 1. **Scanning a QR code** will direct the user to the event details page.
 2. **Selecting an event** from the list will open its details page.
