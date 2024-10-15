@@ -1,6 +1,8 @@
 # System Design Overview
 
 ## Class: User
+<img width="310" alt="Screen Shot 2024-10-14 at 5 54 25 PM" src="https://github.com/user-attachments/assets/01ae17b8-a949-4fb2-b636-7f8b66550df9">
+
 **Responsibilities:**
 - Maintain user profile
 - Join or leave waiting lists
