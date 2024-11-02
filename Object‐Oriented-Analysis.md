@@ -92,8 +92,6 @@ files, images, QR code data
 - **Organizer**
 - **Administrator**
 
-# System Design Overview
-
 ## Class: Waiting List
 <img width="323" alt="Screen Shot 2024-11-02 at 5 39 55 PM" src="https://github.com/user-attachments/assets/874ee576-d1ae-41e3-9973-66cdf8615b25">
 
@@ -108,3 +106,14 @@ files, images, QR code data
 - **Entrant**
 - **Organizer**
 
+## Class: Facility
+<img width="371" alt="Screen Shot 2024-11-02 at 5 48 14 PM" src="https://github.com/user-attachments/assets/c7ef605f-5376-4a63-bc59-602d94326875">
+
+**Responsibilities:**
+- Store and return venue details
+- Interact with geolocation services to get precise location
+
+**Collaborators:**
+- **Image Manager**
+- **Organizer**
+- **Geolocation Manager**
