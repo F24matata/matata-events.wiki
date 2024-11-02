@@ -117,3 +117,16 @@ files, images, QR code data
 - **Image Manager**
 - **Organizer**
 - **Geolocation Manager**
+
+## Class: Geolocation Manager
+<img width="312" alt="Screen Shot 2024-11-02 at 5 39 40 PM" src="https://github.com/user-attachments/assets/b6988d57-e6eb-4237-bb50-94c471a54023">
+
+**Responsibilities:**
+- Store location data for users
+-Enables the use of geolocation for all users
+
+**Collaborators:**
+- **Event**
+- **Entrant**
+- **Admin**
+- **Organizer**
