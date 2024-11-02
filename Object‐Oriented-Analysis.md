@@ -91,3 +91,20 @@ files, images, QR code data
 - **Event**
 - **Organizer**
 - **Administrator**
+
+# System Design Overview
+
+## Class: Waiting List
+<img width="323" alt="Screen Shot 2024-11-02 at 5 39 55 PM" src="https://github.com/user-attachments/assets/874ee576-d1ae-41e3-9973-66cdf8615b25">
+
+**Responsibilities:**
+- Maintain a functional waiting list
+- Store information of users currently in the waiting list
+- Return necessary information to entrants and organizers respectively
+
+**Collaborators:**
+- **Event**
+- **Notification**
+- **Entrant**
+- **Organizer**
+
