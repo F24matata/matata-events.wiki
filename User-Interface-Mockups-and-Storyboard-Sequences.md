@@ -39,10 +39,7 @@
 8. Clicking the **draw button** will take the organizer to the page where they can select their attendees.
 
 ## UI
-### Legend included
-![image](https://github.com/user-attachments/assets/80f4c7ad-cfc8-4627-b70a-edf12715da2c)
-### No legend included
-![image](https://github.com/user-attachments/assets/70fb5532-b462-45f5-a2ad-7e5599369400)
+![image](https://github.com/user-attachments/assets/b1d1d62b-2751-42d1-a76f-9dd96e1fc7c1)
 
 # Admin View
 ## Legend/Key
