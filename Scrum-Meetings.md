@@ -9,7 +9,7 @@ The team meets every Wednesday and Sunday at 8 pm, with a rotating presenter, to
 
 These meetings are essential for steady progress and high-quality development.
 
-# Meeting Chart
+## Meeting Chart
 
 | Date         | Status |
 |--------------|--------|
