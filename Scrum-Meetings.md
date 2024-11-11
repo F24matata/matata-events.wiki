@@ -11,20 +11,27 @@ The team meets every **Wednesday** and **Sunday** at **8 pm**. Each session has 
 
 ## Meeting Chart 📊
 
-| Date         | Status |
-|--------------|--------|
-| Wed, Oct 2   | ✔️     |
-| Sun, Oct 6   | ✔️     |
-| Wed, Oct 9   | ✔️     |
-| Sun, Oct 13  | ✔️     |
-| Wed, Oct 16  | ✔️     |
-| Sun, Oct 20  | ✔️     |
-| Wed, Oct 23  | ✔️     |
-| Sun, Oct 27  | ✔️     |
-| Wed, Oct 30  | ✔️     |
-| Sun, Nov 3   | ✔️     |
-| Wed, Nov 6   | ✔️     |
-| Sun, Nov 10  | ❌     |
+| Date         | Status | Attendance                                                    |
+|--------------|--------|---------------------------------------------------------------|
+| Wed, Oct 2   | ✔️     | Chirooth ✔️ | Shivaansh ✔️ | Brian ✔️ | Yuqi ✔️ | Gurleen ✔️ | Richard ✔️  |
+| Sun, Oct 6   | ✔️     | Chirooth ✔️ | Shivaansh ✔️ | Brian ✔️ | Yuqi ✔️ | Gurleen ✔️ | Richard ✔️  |
+| Wed, Oct 9   | ✔️     | Chirooth ✔️ | Shivaansh ✔️ | Brian ✔️ | Yuqi ✔️ | Gurleen ✔️ | Richard ✔️  |
+| Sun, Oct 13  | ✔️     | Chirooth ✔️ | Shivaansh ✔️ | Brian ✔️ | Yuqi ✔️ | Gurleen ✔️ | Richard ✔️  |
+| Wed, Oct 16  | ✔️     | Chirooth ✔️ | Shivaansh ✔️ | Brian ✔️ | Yuqi ✔️ | Gurleen ✔️ | Richard ✔️  |
+| Sun, Oct 20  | ✔️     | Chirooth ✔️ | Shivaansh ✔️ | Brian ✔️ | Yuqi ✔️ | Gurleen ✔️ | Richard ✔️  |
+| Wed, Oct 23  | ❌     | None                                                           |
+| Sun, Oct 27  | ✔️     | Chirooth ✔️ | Shivaansh ✔️ | Brian ✔️ | Yuqi ✔️ | Gurleen ❌ | Richard ✔️  |
+| Wed, Oct 30  | ✔️     | Chirooth ✔️ | Shivaansh ✔️ | Brian ✔️ | Yuqi ✔️ | Gurleen ❌ | Richard ✔️  |
+| Sun, Nov 3   | ✔️     | Chirooth ✔️ | Shivaansh ✔️ | Brian ✔️ | Yuqi ✔️ | Gurleen ✔️ | Richard ✔️  |
+| Wed, Nov 6   | ✔️     | Chirooth ✔️ | Shivaansh ✔️ | Brian ✔️ | Yuqi ✔️ | Gurleen ✔️ | Richard ✔️  |
+| Sun, Nov 10  | ❌     | None                                                           |
+
+---
+
+### Tips for Readability:
+- **Attendance Column**: Use individual checkmarks next to each name to indicate presence, making it easy to scan across rows.
+- **Table Layout**: Adjust column widths if possible, or wrap names to the next line for a cleaner look if viewing in a narrower window.
+
 
 ---
 
