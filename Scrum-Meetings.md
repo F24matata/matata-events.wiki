@@ -13,17 +13,17 @@ The team meets every **Wednesday** and **Sunday** at **8 pm**. Each session has 
 
 | Date         | Status | Attendance                                                    |
 |--------------|--------|---------------------------------------------------------------|
-| Wed, Oct 2   | ✅     | Chirooth ✅ | Shivaansh ✅ | Brian ✅ | Yuqi ✅ | Gurleen ✅ | Richard ✅  |
-| Sun, Oct 6   | ✅     | Chirooth ✅ | Shivaansh ✅ | Brian ✅ | Yuqi ✅ | Gurleen ✅ | Richard ✅  |
-| Wed, Oct 9   | ✅     | Chirooth ✅ | Shivaansh ✅ | Brian ✅ | Yuqi ✅ | Gurleen ✅ | Richard ✅  |
-| Sun, Oct 13  | ✅     | Chirooth ✅ | Shivaansh ✅ | Brian ✅ | Yuqi ✅ | Gurleen ✅ | Richard ✅  |
-| Wed, Oct 16  | ✅     | Chirooth ✅ | Shivaansh ✅ | Brian ✅ | Yuqi ✅ | Gurleen ✅ | Richard ✅  |
-| Sun, Oct 20  | ✅     | Chirooth ✅ | Shivaansh ✅ | Brian ✅ | Yuqi ✅ | Gurleen ✅ | Richard ✅  |
+| Wed, Oct 2   | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ✅, Richard ✅ |
+| Sun, Oct 6   | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ✅, Richard ✅ |
+| Wed, Oct 9   | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ✅, Richard ✅ |
+| Sun, Oct 13  | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ✅, Richard ✅ |
+| Wed, Oct 16  | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ✅, Richard ✅ |
+| Sun, Oct 20  | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ✅, Richard ✅ |
 | Wed, Oct 23  | ❌     | None                                                           |
-| Sun, Oct 27  | ✅     | Chirooth ✅ | Shivaansh ✅ | Brian ✅ | Yuqi ✅ | Gurleen ❌ | Richard ✅  |
-| Wed, Oct 30  | ✅     | Chirooth ✅ | Shivaansh ✅ | Brian ✅ | Yuqi ✅ | Gurleen ❌ | Richard ✅  |
-| Sun, Nov 3   | ✅     | Chirooth ✅ | Shivaansh ✅ | Brian ✅ | Yuqi ✅ | Gurleen ✅ | Richard ✅  |
-| Wed, Nov 6   | ✅     | Chirooth ✅ | Shivaansh ✅ | Brian ✅ | Yuqi ✅ | Gurleen ✅ | Richard ✅  |
+| Sun, Oct 27  | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ❌, Richard ✅ |
+| Wed, Oct 30  | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ❌, Richard ✅ |
+| Sun, Nov 3   | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ✅, Richard ✅ |
+| Wed, Nov 6   | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ✅, Richard ✅ |
 | Sun, Nov 10  | ❌     | None                                                           |
 
 ---
