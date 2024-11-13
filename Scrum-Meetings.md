@@ -25,20 +25,31 @@ The team meets every **Wednesday** and **Sunday** at **8 pm**. Each session has 
 | Sun, Nov 3   | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ✅, Richard ✅ |
 | Wed, Nov 6   | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ✅, Richard ✅ |
 | Sun, Nov 10  | ❌     | None                                                           |
+| Wed, Nov 13  | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ✅, Richard ✅ |
 
 ---
 
 ## Attendance Sheet 📅
 
-| Team Member  | Oct 2 | Oct 6 | Oct 9 | Oct 13 | Oct 16 | Oct 20 | Oct 23 | Oct 27 | Oct 30 | Nov 3 | Nov 6 | Nov 10 |
-|--------------|-------|-------|-------|--------|--------|--------|--------|--------|--------|-------|-------|--------|
-| Chirooth     | ✅    | ✅    | ✅    | ✅     | ✅     | ✅     | ❌     | ✅     | ✅     | ✅    | ✅    | ❌     |
-| Shivaansh    | ✅    | ✅    | ✅    | ✅     | ✅     | ✅     | ❌     | ✅     | ✅     | ✅    | ✅    | ❌     |
-| Brian        | ✅    | ✅    | ✅    | ✅     | ✅     | ✅     | ❌     | ✅     | ✅     | ✅    | ✅    | ❌     |
-| Yuqi         | ✅    | ✅    | ✅    | ✅     | ✅     | ✅     | ❌     | ✅     | ✅     | ✅    | ✅    | ❌     |
-| Gurleen      | ✅    | ✅    | ✅    | ✅     | ✅     | ✅     | ❌     | ❌     | ❌     | ✅    | ✅    | ❌     |
-| Richard      | ✅    | ✅    | ✅    | ✅     | ✅     | ✅     | ❌     | ✅     | ✅     | ✅    | ✅    | ❌     |
+### October
+| Team Member  | Oct 2 | Oct 6 | Oct 9 | Oct 13 | Oct 16 | Oct 20 | Oct 23 | Oct 27 | Oct 30 |
+|--------------|-------|-------|-------|--------|--------|--------|--------|--------|--------|
+| Chirooth     | ✅    | ✅    | ✅    | ✅     | ✅     | ✅     | ❌     | ✅     | ✅     |
+| Shivaansh    | ✅    | ✅    | ✅    | ✅     | ✅     | ✅     | ❌     | ✅     | ✅     |
+| Brian        | ✅    | ✅    | ✅    | ✅     | ✅     | ✅     | ❌     | ✅     | ✅     |
+| Yuqi         | ✅    | ✅    | ✅    | ✅     | ✅     | ✅     | ❌     | ✅     | ✅     |
+| Gurleen      | ✅    | ✅    | ✅    | ✅     | ✅     | ✅     | ❌     | ❌     | ❌     |
+| Richard      | ✅    | ✅    | ✅    | ✅     | ✅     | ✅     | ❌     | ✅     | ✅     |
 
+### November
+| Team Member  | Nov 3 | Nov 6 | Nov 10 | Nov 13 |
+|--------------|-------|-------|--------|--------|
+| Chirooth     | ✅    | ✅    | ❌     | ✅    |
+| Shivaansh    | ✅    | ✅    | ❌     | ✅    |
+| Brian        | ✅    | ✅    | ❌     | ✅    |
+| Yuqi         | ✅    | ✅    | ❌     | ✅    |
+| Gurleen      | ✅    | ✅    | ❌     | ✅    |
+| Richard      | ✅    | ✅    | ❌     | ✅    |
 ---
 
 ![Meeting Chart Visual](https://github.com/user-attachments/assets/cb1f9f49-d81c-4347-8843-7b6f330a62b9)
