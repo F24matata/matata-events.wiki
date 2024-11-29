@@ -24,10 +24,12 @@ The team meets every **Wednesday** and **Sunday** at **8 pm**. Each session has 
 | Wed, Oct 30  | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ❌, Richard ✅ |
 | Sun, Nov 3   | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ✅, Richard ✅ |
 | Wed, Nov 6   | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ✅, Richard ✅ |
-| Sun, Nov 10  | ❌     | None                                                           |
+| Sun, Nov 10  | ❌     | None                                                                    |
 | Wed, Nov 13  | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ✅, Richard ✅ |
-| Sun, Nov 17  | ✅     | Chirooth ✅, Shivaansh ✅, Brian ❌, Yuqi ✅, Gurleen ✅, Richard ✅ |
-
+| Sun, Nov 17  | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ✅, Richard ✅ |
+| Sun, Nov 20  | ✅     | Chirooth ✅, Shivaansh ✅, Brian ✅, Yuqi ✅, Gurleen ✅, Richard ✅ |
+| Sun, Nov 24  | ✅     | Chirooth ✅, Shivaansh ✅, Brian ❌, Yuqi ✅, Gurleen ✅, Richard ✅ |
+| Sun, Nov 27  | ❌     | None                                                                    |
 ---
 
 ## Attendance Sheet 📅
@@ -43,14 +45,14 @@ The team meets every **Wednesday** and **Sunday** at **8 pm**. Each session has 
 | Richard      | ✅    | ✅    | ✅    | ✅     | ✅     | ✅     | ❌     | ✅     | ✅     |
 
 ### November
-| Team Member  | Nov 3 | Nov 6 | Nov 10 | Nov 13 | Nov 17 |
-|--------------|-------|-------|--------|--------|--------|
-| Chirooth     | ✅    | ✅    | ❌     | ✅    | ✅    |
-| Shivaansh    | ✅    | ✅    | ❌     | ✅    | ✅    |
-| Brian        | ✅    | ✅    | ❌     | ✅    | ❌    |
-| Yuqi         | ✅    | ✅    | ❌     | ✅    | ✅    |
-| Gurleen      | ✅    | ✅    | ❌     | ✅    | ✅    |
-| Richard      | ✅    | ✅    | ❌     | ✅    | ✅    |
+| Team Member  | Nov 3 | Nov 6 | Nov 10 | Nov 13 | Nov 17 | Nov 20 | Nov 24 | Nov 27 |
+|--------------|-------|-------|--------|--------|--------|--------|--------|--------|
+| Chirooth     | ✅    | ✅    | ❌     | ✅    | ✅    | ✅    | ✅    | ✅    |
+| Shivaansh    | ✅    | ✅    | ❌     | ✅    | ✅    | ✅    | ✅    | ✅    |
+| Brian        | ✅    | ✅    | ❌     | ✅    | ❌    | ✅    | ❌    | ✅    |
+| Yuqi         | ✅    | ✅    | ❌     | ✅    | ✅    | ✅    | ✅    | ✅    |
+| Gurleen      | ✅    | ✅    | ❌     | ✅    | ✅    | ✅    | ✅    | ✅    |
+| Richard      | ✅    | ✅    | ❌     | ✅    | ✅    | ✅    | ✅    | ✅    |
 ---
 
 ![Meeting Chart Visual](https://github.com/user-attachments/assets/cb1f9f49-d81c-4347-8843-7b6f330a62b9)
