@@ -55,10 +55,9 @@
 9. Clicking on a user profile grants the admin access to edit that specific user's details.
 
 ## UI
-### Legend included
-![image](https://github.com/user-attachments/assets/01307f3a-238b-404b-9e09-08ddcd604993)
-### No legend included
-![image](https://github.com/user-attachments/assets/afa09a2e-d6f7-4cb5-9b6e-1d87c8e6e206)
+![image](https://github.com/user-attachments/assets/5ff96f5c-2b7a-4e0d-a29b-c5f6895d23e9)
+
+
 
 
 
