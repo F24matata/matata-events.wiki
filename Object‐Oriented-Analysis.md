@@ -121,8 +121,8 @@ files, images, QR code data
 - **Organizer**
 - **Geolocation Manager**
 
-## Class: Geolocation Manager
-<img width="312" alt="Screen Shot 2024-11-02 at 5 39 40 PM" src="https://github.com/user-attachments/assets/b6988d57-e6eb-4237-bb50-94c471a54023">
+## Class: Maps
+<img width="172" alt="Screen Shot 2024-12-02 at 3 09 24 PM" src="https://github.com/user-attachments/assets/101df4cb-3265-44f9-a8ec-437aec97d182">
 
 **Responsibilities:**
 - Store location data for users
