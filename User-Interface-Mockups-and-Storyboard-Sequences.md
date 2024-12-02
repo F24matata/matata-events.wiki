@@ -21,7 +21,8 @@
 
 ## UI
 
-![image](https://github.com/user-attachments/assets/e8efad74-3b99-404d-b847-123bd3708735)
+![image](https://github.com/user-attachments/assets/4f81bdac-cecb-4965-a7d1-d2201dfeb55b)
+
 
 
 
@@ -39,7 +40,7 @@
 8. Clicking the **draw button** will take the organizer to the page where they can select their attendees.
 
 ## UI
-![image](https://github.com/user-attachments/assets/b1d1d62b-2751-42d1-a76f-9dd96e1fc7c1)
+![image](https://github.com/user-attachments/assets/5a355cb5-ad7a-42b5-80e9-330c90df9bc6)
 
 # Admin View
 ## Legend/Key
