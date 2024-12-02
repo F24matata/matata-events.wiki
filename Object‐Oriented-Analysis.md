@@ -1,7 +1,7 @@
 # System Design Overview
 
 ## UML Diagram
-![CMPUT301UML drawio](https://github.com/user-attachments/assets/7cc373e0-583f-43f2-bd78-c1998ab24226)
+![Project4UML](https://github.com/user-attachments/assets/cada2d49-2a9e-4ca3-a213-011ab975aeb4)
 
 ## Class: User
 <img width="310" alt="Screen Shot 2024-10-14 at 5 54 25 PM" src="https://github.com/user-attachments/assets/01ae17b8-a949-4fb2-b636-7f8b66550df9">
